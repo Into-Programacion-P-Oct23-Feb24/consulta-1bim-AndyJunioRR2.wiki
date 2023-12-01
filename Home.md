@@ -44,3 +44,23 @@ _Este operador en Python es muy similar al operador “?” de otros lenguajes, 
 
 **resultado = valor_si if (condición) else valor_no**
 ### Sentencia SWITCH en Python
+_Si programaron en otros lenguajes generalmente siempre se habla la sentencia SWITCH, pero en Python no posee esta sentencia entonces se puede sustituir con de dos formas:_
+
+* Usar ELIF con varias condiciones.
+* Emular con un diccionario junto con diferentes funciones.
+## Bucles en Python
+### Ciclo WHILE
+_El ciclo WHILE ejecuta un fragmente de código mientras una condición preestablecida se cumpla._
+
+_Para ejecutar un ciclo WHILE se debe:_
+
+* Escribir “while” primeramente
+* Seguidamente se escribe la condición a evaluar
+* Se cierra la sentencia con dos puntos
+
+_Se hace uso de contadores para limitar el while_
+
+**Observaciones de este ciclo While son:**
+
+* Usamos la palabra “break” para salir del bucle infinito.
+* Para mostrar caracteres especiales como la doble comilla utilizamos el prefijo “\” para evitar errores al momento de ejecutar el algoritmo.
